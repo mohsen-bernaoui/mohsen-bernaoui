@@ -1,15 +1,23 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Mohsen Bernaoui, full-stack developer in Tunis. Java, Spring Boot, Quarkus, Node.js, React, Angular, TypeScript. A request log shows a booking made, the same slot refused, a payment retry charged once, an unsigned webhook and another client's record rejected.">
+  <img src="assets/banner.svg" width="100%" alt="Mohsen Bernaoui, full-stack developer in Tunis. Java, Spring Boot, Quarkus, Go, Rust, Node.js, React, Angular, TypeScript. A request log shows a booking made, the same slot refused, a payment retry charged once, an unsigned webhook and another client's record rejected.">
 </p>
 
 I build web platforms from the database to the screen, mostly with Java, Node.js, React and Angular.
-Each of the eight featured projects has screenshots, a Docker Compose setup and tests that run in CI.
+Each of the nine featured projects has screenshots, a Docker Compose setup and tests that run in CI.
 
 [Portfolio](https://mohsenportfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mohsen-bernaoui/)
 
 ## Projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/mohsen-bernaoui/fraud-detection-platform"><img src="https://raw.githubusercontent.com/mohsen-bernaoui/fraud-detection-platform/main/docs/live.png" alt="Live card payments being approved, held or declined"></a>
+<br><b><a href="https://github.com/mohsen-bernaoui/fraud-detection-platform">Card fraud detection</a></b><br>
+A Rust engine scores each payment over gRPC, Go services keep the books and the review queue, and you can attack it from the console to watch it react.<br>
+<sub>Rust · Go · gRPC · Angular · RabbitMQ · YugabyteDB · Traefik · OpenTelemetry · Kubernetes</sub>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/mohsen-bernaoui/deep-cortex-esg"><img src="https://raw.githubusercontent.com/mohsen-bernaoui/deep-cortex-esg/main/docs/screenshots/owner-forecasts.png" alt="Five-year forecasts in the ESG reporting platform"></a>
@@ -117,6 +125,7 @@ What US employers declare they pay, by job and company.<br>
 | MariaDB | [Courses](https://github.com/mohsen-bernaoui/learning-marketplace), catalogue service |
 | SQL Server | [Courses](https://github.com/mohsen-bernaoui/learning-marketplace), payment service; [parcels](https://github.com/mohsen-bernaoui/parcel-tracking-platform), notification service |
 | Oracle | [Student residences](https://github.com/mohsen-bernaoui/student-residence-manager) |
+| YugabyteDB | [Card fraud detection](https://github.com/mohsen-bernaoui/fraud-detection-platform) |
 | TimescaleDB | [Salary tracker](https://github.com/mohsen-bernaoui/LinkedIn_Scraper) |
 | CockroachDB | [H-1B salary explorer](https://github.com/mohsen-bernaoui/Web-Scrapper) |
 | DuckDB | [Contact finder](https://github.com/mohsen-bernaoui/contact-extraction-tool) |
@@ -129,10 +138,10 @@ What US employers declare they pay, by job and company.<br>
 
 | Area | Tools |
 |---|---|
-| Back end | Java, Spring Boot, Spring Security, Spring Cloud, Quarkus, Node.js, Express, Python, FastAPI, Django, C# / .NET |
+| Back end | Java, Spring Boot, Spring Security, Spring Cloud, Quarkus, Go, Rust, Node.js, Express, Python, FastAPI, Django, C# / .NET |
 | Front end | React, Redux Toolkit, Angular (signals), TypeScript, RxJS, Angular Material, Tailwind CSS, Bootstrap, Vite |
-| Messaging and APIs | REST, GraphQL, Kafka, WebSockets, Socket.IO, signed webhooks |
-| Delivery | Docker, Kubernetes, GitHub Actions, Jenkins, SonarQube, Nexus, Prometheus, Grafana |
+| Messaging and APIs | REST, gRPC, GraphQL, Kafka, RabbitMQ, WebSockets, Socket.IO, signed webhooks |
+| Delivery | Docker, Kubernetes, Traefik, GitHub Actions, Jenkins, SonarQube, Nexus, Prometheus, Grafana, OpenTelemetry, Jaeger |
 | Testing and security | JUnit, Testcontainers, Playwright, Vitest, pytest, JWT, OAuth 2.0, Keycloak |
 
 Earlier university and learning work, from C and STM32 to first web pages, is in

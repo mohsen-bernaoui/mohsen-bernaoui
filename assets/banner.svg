@@ -6,8 +6,8 @@
   <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
     <text x="64" y="138" font-size="60" font-weight="700" fill="#f4f7fb" letter-spacing="-1">Mohsen Bernaoui</text>
     <text x="66" y="184" font-size="26" fill="#c3d0de">Full-stack developer in Tunis</text>
-    <text x="66" y="240" font-size="19" fill="#8fa3b8">Java · Spring Boot · Quarkus · Node.js</text>
-    <text x="66" y="270" font-size="19" fill="#8fa3b8">React · Angular · TypeScript</text>
+    <text x="66" y="240" font-size="19" fill="#8fa3b8">Java · Spring Boot · Quarkus · Go · Rust</text>
+    <text x="66" y="270" font-size="19" fill="#8fa3b8">Node.js · React · Angular · TypeScript</text>
   </g>
 
   <rect x="648" y="44" width="584" height="272" rx="12" fill="#0a111a" stroke="#22344a"/>
