@@ -68,6 +68,33 @@ Trainers plan, clients log and check in weekly, and the server decides who may o
 </tr>
 </table>
 
+## Data apps
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/mohsen-bernaoui/contact-extraction-tool"><img src="https://raw.githubusercontent.com/mohsen-bernaoui/contact-extraction-tool/main/docs/contacts.png" alt="Contacts found in imported documents"></a>
+<br><b><a href="https://github.com/mohsen-bernaoui/contact-extraction-tool">Contact finder</a></b><br>
+Drop in PDF, Excel and text files, get one clean contact list.<br>
+<sub>Angular 22 signals · FastAPI · DuckDB</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/mohsen-bernaoui/LinkedIn_Scraper"><img src="https://raw.githubusercontent.com/mohsen-bernaoui/LinkedIn_Scraper/main/docs/home.png" alt="Salary figures over time"></a>
+<br><b><a href="https://github.com/mohsen-bernaoui/LinkedIn_Scraper">Salary tracker</a></b><br>
+Import saved job-search pages and follow pay week by week.<br>
+<sub>Django · TimescaleDB</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/mohsen-bernaoui/Web-Scrapper"><img src="https://raw.githubusercontent.com/mohsen-bernaoui/Web-Scrapper/main/docs/salaries.png" alt="Salaries declared by US employers"></a>
+<br><b><a href="https://github.com/mohsen-bernaoui/Web-Scrapper">H-1B salary explorer</a></b><br>
+What US employers declare they pay, by job and company.<br>
+<sub>Django · CockroachDB · Bootstrap</sub>
+</td>
+</tr>
+</table>
+
+**Try in the browser:** [Rock, paper, scissors](https://mohsen-bernaoui.github.io/Rock-Paper-Scissors/) against a computer that learns your habits · [Deep Cortex product page](https://mohsen-bernaoui.github.io/Landing_Page/)
+
 | More | What it is | Built with |
 |---|---|---|
 | [Inventory and invoicing](https://github.com/mohsen-bernaoui/inventory-invoicing-api) | API with a delivery pipeline and monitoring kept as code. Team DevOps coursework. | Spring Boot, MySQL, Jenkins, SonarQube, Nexus, Prometheus, Grafana |
@@ -77,17 +104,22 @@ Trainers plan, clients log and check in weekly, and the server decides who may o
 | [Recruitment platform](https://github.com/mohsen-bernaoui/TuniTech) | Candidate profiles, application pipeline, interviews. University team project. | React, Node.js, MongoDB |
 | [Hestia](https://github.com/mohsen-bernaoui/Hestia) | Career platform with real-time chat. My first university team project. | React, Node.js, MongoDB, Socket.IO |
 | [Training centre](https://github.com/mohsen-bernaoui/HorizonFrontEnd) and its [API](https://github.com/mohsen-bernaoui/HorizonBackEnd) | Students, classes, courses, grades and payments | React, TypeScript, Express, MongoDB |
-| [Contact extraction](https://github.com/mohsen-bernaoui/contact-extraction-tool) | Collects addresses from a folder of documents into one CSV | Python |
+| [Services marketplace API](https://github.com/mohsen-bernaoui/Micro_Service) | Categories, services, orders, reviews and complaints. Team coursework, rebuilt. | Spring Boot, MySQL, Flyway |
+| [Rock, paper, scissors](https://github.com/mohsen-bernaoui/Rock-Paper-Scissors) | Online rooms where neither player sees the other's pick early | Node.js, Socket.IO, Docker |
+| [Polling station manager](https://github.com/mohsen-bernaoui/Gestion-des-votes-des-municipalit-s-) | Desktop app from my first year, restructured and tested | C, GTK |
 
 ## Databases
 
 | Engine | Used in |
 |---|---|
 | PostgreSQL | [Support desk](https://github.com/mohsen-bernaoui/helpdesk-sla-dashboard), [room booking](https://github.com/mohsen-bernaoui/facility-booking-platform), [courses](https://github.com/mohsen-bernaoui/learning-marketplace), [parcels](https://github.com/mohsen-bernaoui/parcel-tracking-platform), [outreach tracker](https://github.com/mohsen-bernaoui/job-outreach-tracker) |
-| MySQL | [Freelance marketplace](https://github.com/mohsen-bernaoui/freelance-marketplace), [inventory](https://github.com/mohsen-bernaoui/inventory-invoicing-api) |
+| MySQL | [Freelance marketplace](https://github.com/mohsen-bernaoui/freelance-marketplace), [inventory](https://github.com/mohsen-bernaoui/inventory-invoicing-api), [services marketplace](https://github.com/mohsen-bernaoui/Micro_Service) |
 | MariaDB | [Courses](https://github.com/mohsen-bernaoui/learning-marketplace), catalogue service |
 | SQL Server | [Courses](https://github.com/mohsen-bernaoui/learning-marketplace), payment service; [parcels](https://github.com/mohsen-bernaoui/parcel-tracking-platform), notification service |
 | Oracle | [Student residences](https://github.com/mohsen-bernaoui/student-residence-manager) |
+| TimescaleDB | [Salary tracker](https://github.com/mohsen-bernaoui/LinkedIn_Scraper) |
+| CockroachDB | [H-1B salary explorer](https://github.com/mohsen-bernaoui/Web-Scrapper) |
+| DuckDB | [Contact finder](https://github.com/mohsen-bernaoui/contact-extraction-tool) |
 | SQLite | [Startup mailer](https://github.com/mohsen-bernaoui/startup-mailer) |
 | MongoDB | [ESG platform](https://github.com/mohsen-bernaoui/deep-cortex-esg), [fitness](https://github.com/mohsen-bernaoui/fitness-coaching-platform), [freelance](https://github.com/mohsen-bernaoui/freelance-marketplace), [recruitment](https://github.com/mohsen-bernaoui/TuniTech), [Hestia](https://github.com/mohsen-bernaoui/Hestia) |
 | Redis | [Support desk](https://github.com/mohsen-bernaoui/helpdesk-sla-dashboard), queue cache |
@@ -97,11 +129,11 @@ Trainers plan, clients log and check in weekly, and the server decides who may o
 
 | Area | Tools |
 |---|---|
-| Back end | Java, Spring Boot, Spring Security, Spring Cloud, Quarkus, Node.js, Express, FastAPI, C# / .NET |
-| Front end | React, Redux Toolkit, Angular, TypeScript, RxJS, Angular Material, Tailwind CSS, Vite |
-| Messaging and APIs | REST, GraphQL, Kafka, WebSockets, signed webhooks |
+| Back end | Java, Spring Boot, Spring Security, Spring Cloud, Quarkus, Node.js, Express, Python, FastAPI, Django, C# / .NET |
+| Front end | React, Redux Toolkit, Angular (signals), TypeScript, RxJS, Angular Material, Tailwind CSS, Bootstrap, Vite |
+| Messaging and APIs | REST, GraphQL, Kafka, WebSockets, Socket.IO, signed webhooks |
 | Delivery | Docker, Kubernetes, GitHub Actions, Jenkins, SonarQube, Nexus, Prometheus, Grafana |
-| Testing and security | JUnit, Testcontainers, Playwright, pytest, JWT, OAuth 2.0, Keycloak |
+| Testing and security | JUnit, Testcontainers, Playwright, Vitest, pytest, JWT, OAuth 2.0, Keycloak |
 
 Earlier university and learning work, from C and STM32 to first web pages, is in
 [all repositories](https://github.com/mohsen-bernaoui?tab=repositories).
