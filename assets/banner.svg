@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-labelledby="t d">
+  <title id="t">Mohsen Bernaoui, full-stack developer in Tunis</title>
+  <desc id="d">A request log: a booking is created, the same slot is refused, a payment is charged once, an unsigned webhook and another client's record are rejected.</desc>
+  <rect width="1280" height="360" rx="18" fill="#101a26"/>
+
+  <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+    <text x="64" y="138" font-size="60" font-weight="700" fill="#f4f7fb" letter-spacing="-1">Mohsen Bernaoui</text>
+    <text x="66" y="184" font-size="26" fill="#c3d0de">Full-stack developer in Tunis</text>
+    <text x="66" y="240" font-size="19" fill="#8fa3b8">Java · Spring Boot · Quarkus · Node.js</text>
+    <text x="66" y="270" font-size="19" fill="#8fa3b8">React · Angular · TypeScript</text>
+  </g>
+
+  <rect x="648" y="44" width="584" height="272" rx="12" fill="#0a111a" stroke="#22344a"/>
+  <g font-family="ui-monospace, 'Cascadia Mono', Consolas, Menlo, monospace" font-size="18">
+    <g fill="#c3d0de">
+      <text x="680" y="92">POST /bookings</text>
+      <text x="680" y="128">POST /bookings</text>
+      <text x="680" y="164">POST /payments</text>
+      <text x="680" y="200">POST /webhooks</text>
+      <text x="680" y="236">GET  /records/42</text>
+    </g>
+    <g font-weight="700">
+      <text x="890" y="92" fill="#6fd9a4">201</text>
+      <text x="890" y="128" fill="#f3bd6b">409</text>
+      <text x="890" y="164" fill="#6fd9a4">200</text>
+      <text x="890" y="200" fill="#ff8f8f">401</text>
+      <text x="890" y="236" fill="#ff8f8f">403</text>
+    </g>
+    <g fill="#8fa3b8">
+      <text x="946" y="92">booked</text>
+      <text x="946" y="128">slot already taken</text>
+      <text x="946" y="164">retry, charged once</text>
+      <text x="946" y="200">bad signature</text>
+      <text x="946" y="236">not your client</text>
+    </g>
+  </g>
+  <line x1="680" y1="260" x2="1200" y2="260" stroke="#22344a"/>
+  <text x="680" y="292" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="19" fill="#f4f7fb">The requests that should fail, fail. And there is a test for it.</text>
+</svg>

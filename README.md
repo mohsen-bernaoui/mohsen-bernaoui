@@ -1,64 +1,107 @@
-# Mohsen Bernaoui
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Mohsen Bernaoui, full-stack developer in Tunis. Java, Spring Boot, Quarkus, Node.js, React, Angular, TypeScript. A request log shows a booking made, the same slot refused, a payment retry charged once, an unsigned webhook and another client's record rejected.">
+</p>
 
-**Full-stack developer in Tunis.** I build web platforms end to end with React, Angular, Node.js and Java Spring Boot.
+I build web platforms from the database to the screen, mostly with Java, Node.js, React and Angular.
+Each of the eight featured projects has screenshots, a Docker Compose setup and tests that run in CI.
 
 [Portfolio](https://mohsenportfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mohsen-bernaoui/)
 
-## What I work on
-
-- APIs with real access rules: roles and ownership checked on the server.
-- Systems made of parts that have to keep working together: gateways, service discovery, webhooks, AI services.
-- The bad day: repeated messages, concurrent requests, a service that is down.
-
-## Selected projects
+## Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/mohsen-bernaoui/deep-cortex-esg"><img src="https://raw.githubusercontent.com/mohsen-bernaoui/deep-cortex-esg/main/docs/screenshots/admin-dashboard.png" alt="Screenshot of the esg reporting platform"></a>
+<a href="https://github.com/mohsen-bernaoui/deep-cortex-esg"><img src="https://raw.githubusercontent.com/mohsen-bernaoui/deep-cortex-esg/main/docs/screenshots/owner-forecasts.png" alt="Five-year forecasts in the ESG reporting platform"></a>
 <br><b><a href="https://github.com/mohsen-bernaoui/deep-cortex-esg">ESG reporting platform</a></b><br>
-Internship project: company verification, four roles and PDF reports. React, Node.js, FastAPI, MongoDB.
+Internship project. Company spaces with four roles, document validation and forecasts from 55 machine learning models.<br>
+<sub>React · Node.js · FastAPI · MongoDB · ChromaDB</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/mohsen-bernaoui/helpdesk-sla-dashboard"><img src="https://raw.githubusercontent.com/mohsen-bernaoui/helpdesk-sla-dashboard/main/docs/screenshots/dashboard.png" alt="Screenshot of the support ticket dashboard"></a>
-<br><b><a href="https://github.com/mohsen-bernaoui/helpdesk-sla-dashboard">Support ticket dashboard</a></b><br>
-SLA clocks and breach alerts that reach the screen live. Java 21, Spring Boot, Angular, PostgreSQL, Redis.
+<a href="https://github.com/mohsen-bernaoui/parcel-tracking-platform"><img src="https://raw.githubusercontent.com/mohsen-bernaoui/parcel-tracking-platform/main/docs/screenshots/dashboard.png" alt="Parcel tracking dashboard"></a>
+<br><b><a href="https://github.com/mohsen-bernaoui/parcel-tracking-platform">Parcel tracking</a></b><br>
+Carriers send signed webhooks, events travel through Kafka, and a second service emails the recipient.<br>
+<sub>Java · Quarkus · GraphQL · Kafka · C# / .NET · Redux Toolkit · Kubernetes · Grafana</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/mohsen-bernaoui/facility-booking-platform"><img src="https://raw.githubusercontent.com/mohsen-bernaoui/facility-booking-platform/main/docs/screenshots/find.png" alt="Screenshot of the meeting room booking"></a>
+<a href="https://github.com/mohsen-bernaoui/helpdesk-sla-dashboard"><img src="https://raw.githubusercontent.com/mohsen-bernaoui/helpdesk-sla-dashboard/main/docs/screenshots/dashboard.png" alt="Support ticket dashboard with SLA figures"></a>
+<br><b><a href="https://github.com/mohsen-bernaoui/helpdesk-sla-dashboard">Support desk with SLA clocks</a></b><br>
+Breach alerts reach the screen live, customers follow their ticket and rate the answer.<br>
+<sub>Java 21 · Spring Boot · Angular · WebSockets · PostgreSQL · Redis</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/mohsen-bernaoui/facility-booking-platform"><img src="https://raw.githubusercontent.com/mohsen-bernaoui/facility-booking-platform/main/docs/screenshots/find.png" alt="Meeting rooms with their day timelines"></a>
 <br><b><a href="https://github.com/mohsen-bernaoui/facility-booking-platform">Meeting room booking</a></b><br>
-Keycloak sign-in, three roles, and a database constraint that blocks double booking. Java 17, Spring Boot, Angular.
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/mohsen-bernaoui/freelance-marketplace"><img src="https://raw.githubusercontent.com/mohsen-bernaoui/freelance-marketplace/main/docs/screenshots/home.png" alt="Screenshot of the freelance marketplace"></a>
-<br><b><a href="https://github.com/mohsen-bernaoui/freelance-marketplace">Freelance marketplace</a></b><br>
-Spring Boot services behind a gateway, a Node.js payment service, Angular and Keycloak.
+The database blocks double booking. Weekly series, check-in, and a waiting list that books the next person.<br>
+<sub>Java 17 · Spring Boot · Keycloak · Angular · PostgreSQL</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/mohsen-bernaoui/learning-marketplace"><img src="https://raw.githubusercontent.com/mohsen-bernaoui/learning-marketplace/main/docs/screenshots/courses.png" alt="Screenshot of the course marketplace"></a>
+<a href="https://github.com/mohsen-bernaoui/learning-marketplace"><img src="https://raw.githubusercontent.com/mohsen-bernaoui/learning-marketplace/main/docs/screenshots/courses.png" alt="Course catalogue"></a>
 <br><b><a href="https://github.com/mohsen-bernaoui/learning-marketplace">Course marketplace</a></b><br>
-Payments that cannot charge twice, tested with concurrent requests. Spring Boot, Angular, PostgreSQL.
+Payments that cannot charge twice, lesson progress and a certificate anyone can check. One database engine per service.<br>
+<sub>Spring Boot · Spring Cloud Gateway · Angular · MariaDB · SQL Server · PostgreSQL</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/mohsen-bernaoui/fitness-coaching-platform"><img src="https://raw.githubusercontent.com/mohsen-bernaoui/fitness-coaching-platform/main/docs/screenshots/trainer-workouts.png" alt="Screenshot of the fitness coaching platform"></a>
-<br><b><a href="https://github.com/mohsen-bernaoui/fitness-coaching-platform">Fitness coaching platform</a></b><br>
-Trainers plan, clients follow, and the server decides who may open each record. Express, MongoDB, React.
+<a href="https://github.com/mohsen-bernaoui/freelance-marketplace"><img src="https://raw.githubusercontent.com/mohsen-bernaoui/freelance-marketplace/main/docs/screenshots/home.png" alt="Freelance services marketplace"></a>
+<br><b><a href="https://github.com/mohsen-bernaoui/freelance-marketplace">Freelance marketplace</a></b><br>
+Services behind a gateway with discovery: orders, payments, messages, reviews and complaints.<br>
+<sub>Spring Boot · Node.js · Angular · Keycloak · MySQL · MongoDB</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/mohsen-bernaoui/student-residence-manager"><img src="https://raw.githubusercontent.com/mohsen-bernaoui/student-residence-manager/main/docs/screenshots/home.png" alt="Student residences and their free beds"></a>
+<br><b><a href="https://github.com/mohsen-bernaoui/student-residence-manager">Student residences</a></b><br>
+Students reserve a bed and report repairs. A room is never oversold, even when everyone asks at once.<br>
+<sub>Spring Boot · Angular · Oracle Database</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/mohsen-bernaoui/fitness-coaching-platform"><img src="https://raw.githubusercontent.com/mohsen-bernaoui/fitness-coaching-platform/main/docs/screenshots/trainer-checkins.png" alt="Weekly client check-ins waiting for a trainer"></a>
+<br><b><a href="https://github.com/mohsen-bernaoui/fitness-coaching-platform">Fitness coaching</a></b><br>
+Trainers plan, clients log and check in weekly, and the server decides who may open each record.<br>
+<sub>React · Express · MongoDB</sub>
 </td>
 </tr>
 </table>
 
-Also: [job outreach tracker](https://github.com/mohsen-bernaoui/job-outreach-tracker) · [LinkedIn outreach planner](https://github.com/mohsen-bernaoui/linkedin-outreach-planner) · [recruitment website](https://github.com/mohsen-bernaoui/TuniTech) · [all repositories](https://github.com/mohsen-bernaoui?tab=repositories)
+| More | What it is | Built with |
+|---|---|---|
+| [Inventory and invoicing](https://github.com/mohsen-bernaoui/inventory-invoicing-api) | API with a delivery pipeline and monitoring kept as code. Team DevOps coursework. | Spring Boot, MySQL, Jenkins, SonarQube, Nexus, Prometheus, Grafana |
+| [Startup mailer](https://github.com/mohsen-bernaoui/startup-mailer) | Sends job applications at a careful pace, after you approve them | Python, FastAPI, SQLite |
+| [Job outreach tracker](https://github.com/mohsen-bernaoui/job-outreach-tracker) | Campaigns with a daily limit, open tracking and opt-out | Express, Prisma, PostgreSQL, React |
+| [LinkedIn outreach planner](https://github.com/mohsen-bernaoui/linkedin-outreach-planner) | Turns your own data export into a daily plan | FastAPI, PostgreSQL, React |
+| [Recruitment platform](https://github.com/mohsen-bernaoui/TuniTech) | Candidate profiles, application pipeline, interviews. University team project. | React, Node.js, MongoDB |
+| [Hestia](https://github.com/mohsen-bernaoui/Hestia) | Career platform with real-time chat. My first university team project. | React, Node.js, MongoDB, Socket.IO |
+| [Training centre](https://github.com/mohsen-bernaoui/HorizonFrontEnd) and its [API](https://github.com/mohsen-bernaoui/HorizonBackEnd) | Students, classes, courses, grades and payments | React, TypeScript, Express, MongoDB |
+| [Contact extraction](https://github.com/mohsen-bernaoui/contact-extraction-tool) | Collects addresses from a folder of documents into one CSV | Python |
+
+## Databases
+
+| Engine | Used in |
+|---|---|
+| PostgreSQL | [Support desk](https://github.com/mohsen-bernaoui/helpdesk-sla-dashboard), [room booking](https://github.com/mohsen-bernaoui/facility-booking-platform), [courses](https://github.com/mohsen-bernaoui/learning-marketplace), [parcels](https://github.com/mohsen-bernaoui/parcel-tracking-platform), [outreach tracker](https://github.com/mohsen-bernaoui/job-outreach-tracker) |
+| MySQL | [Freelance marketplace](https://github.com/mohsen-bernaoui/freelance-marketplace), [inventory](https://github.com/mohsen-bernaoui/inventory-invoicing-api) |
+| MariaDB | [Courses](https://github.com/mohsen-bernaoui/learning-marketplace), catalogue service |
+| SQL Server | [Courses](https://github.com/mohsen-bernaoui/learning-marketplace), payment service; [parcels](https://github.com/mohsen-bernaoui/parcel-tracking-platform), notification service |
+| Oracle | [Student residences](https://github.com/mohsen-bernaoui/student-residence-manager) |
+| SQLite | [Startup mailer](https://github.com/mohsen-bernaoui/startup-mailer) |
+| MongoDB | [ESG platform](https://github.com/mohsen-bernaoui/deep-cortex-esg), [fitness](https://github.com/mohsen-bernaoui/fitness-coaching-platform), [freelance](https://github.com/mohsen-bernaoui/freelance-marketplace), [recruitment](https://github.com/mohsen-bernaoui/TuniTech), [Hestia](https://github.com/mohsen-bernaoui/Hestia) |
+| Redis | [Support desk](https://github.com/mohsen-bernaoui/helpdesk-sla-dashboard), queue cache |
+| ChromaDB | [ESG platform](https://github.com/mohsen-bernaoui/deep-cortex-esg), search over standards documents |
 
 ## Stack
 
 | Area | Tools |
 |---|---|
-| Front end | React, Angular, TypeScript, Tailwind CSS, Angular Material, RxJS |
-| Back end | Node.js, Express, Java, Spring Boot, Spring Security, FastAPI |
-| Data | PostgreSQL, MySQL, MongoDB, Redis |
-| Delivery and testing | Docker, GitHub Actions, JUnit, Testcontainers, Playwright |
-| Security | JWT, OAuth 2.0, Keycloak |
+| Back end | Java, Spring Boot, Spring Security, Spring Cloud, Quarkus, Node.js, Express, FastAPI, C# / .NET |
+| Front end | React, Redux Toolkit, Angular, TypeScript, RxJS, Angular Material, Tailwind CSS, Vite |
+| Messaging and APIs | REST, GraphQL, Kafka, WebSockets, signed webhooks |
+| Delivery | Docker, Kubernetes, GitHub Actions, Jenkins, SonarQube, Nexus, Prometheus, Grafana |
+| Testing and security | JUnit, Testcontainers, Playwright, pytest, JWT, OAuth 2.0, Keycloak |
+
+Earlier university and learning work, from C and STM32 to first web pages, is in
+[all repositories](https://github.com/mohsen-bernaoui?tab=repositories).
