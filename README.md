@@ -6,6 +6,8 @@ I build web platforms from the database to the screen, mostly with Java, Node.js
 apps with Flutter and React Native. The featured projects have screenshots and tests that run in CI, and every
 one with a server starts with Docker Compose.
 
+**Open to full-stack and AI roles, in Tunisia or remote.**
+
 [Portfolio](https://mohsenportfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mohsen-bernaoui/)
 
 ## Projects
