@@ -1,12 +1,13 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Mohsen Bernaoui, full-stack developer in Tunis. Java, Spring Boot, Quarkus, Go, Rust, Node.js, React, Angular, TypeScript, Flutter, React Native, Python. A request log shows a booking made, the same slot refused, a payment retry charged once, an unsigned webhook and another client's record rejected.">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/banner-narrow.svg">
+    <img src="assets/banner.svg" width="100%" alt="Mohsen Bernaoui, full-stack developer in Tunis, open to full-stack and AI roles in Tunisia or remote. Java, Spring Boot, Quarkus, Go, Rust, Node.js, React, Angular, TypeScript, Flutter, React Native, Python. A request log shows a booking made, the same slot refused, a payment retry charged once, an unsigned webhook and another client's record rejected.">
+  </picture>
 </p>
 
 I build web platforms from the database to the screen, mostly with Java, Node.js, React and Angular, and Android
 apps with Flutter and React Native. The featured projects have screenshots and tests that run in CI, and every
-one with a server starts with Docker Compose.
-
-**Open to full-stack and AI roles, in Tunisia or remote.**
+one with a server starts with Docker Compose. I'm open to full-stack and AI roles, in Tunisia or remote.
 
 [Portfolio](https://mohsenportfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mohsen-bernaoui/)
 

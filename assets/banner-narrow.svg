@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" width="640" height="560" role="img" aria-labelledby="t d">
+  <title id="t">Mohsen Bernaoui, full-stack developer in Tunis, open to full-stack and AI roles</title>
+  <desc id="d">A request log: a taken slot is refused, a payment retry is charged once, another client's record is rejected.</desc>
+  <rect width="640" height="560" rx="18" fill="#101a26"/>
+
+  <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+    <text x="36" y="84" font-size="54" font-weight="700" fill="#f4f7fb" letter-spacing="-1">Mohsen Bernaoui</text>
+    <text x="38" y="130" font-size="30" fill="#c3d0de">Full-stack developer in Tunis</text>
+    <text x="38" y="178" font-size="28" font-weight="700" fill="#6fd9a4">Open to full-stack and AI roles</text>
+    <text x="38" y="214" font-size="28" font-weight="700" fill="#6fd9a4">in Tunisia or remote</text>
+    <text x="38" y="266" font-size="24" fill="#8fa3b8">Java · Spring Boot · Angular · Go · Rust</text>
+    <text x="38" y="300" font-size="24" fill="#8fa3b8">Node.js · React · TypeScript</text>
+    <text x="38" y="334" font-size="24" fill="#8fa3b8">Flutter · React Native · Python · ML</text>
+  </g>
+
+  <rect x="24" y="362" width="592" height="174" rx="12" fill="#0a111a" stroke="#22344a"/>
+  <g font-family="ui-monospace, 'Cascadia Mono', Consolas, Menlo, monospace" font-size="24">
+    <g font-weight="700">
+      <text x="48" y="406" fill="#f3bd6b">409</text>
+      <text x="48" y="448" fill="#6fd9a4">200</text>
+      <text x="48" y="490" fill="#ff8f8f">403</text>
+    </g>
+    <g fill="#c3d0de">
+      <text x="114" y="406">slot already taken</text>
+      <text x="114" y="448">retry, charged once</text>
+      <text x="114" y="490">not your client</text>
+    </g>
+  </g>
+  <text x="48" y="522" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="20" fill="#8fa3b8">Each of these has a test.</text>
+</svg>

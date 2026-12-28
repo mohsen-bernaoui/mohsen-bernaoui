@@ -1,14 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-labelledby="t d">
-  <title id="t">Mohsen Bernaoui, full-stack developer in Tunis</title>
+  <title id="t">Mohsen Bernaoui, full-stack developer in Tunis, open to full-stack and AI roles</title>
   <desc id="d">A request log: a booking is created, the same slot is refused, a payment is charged once, an unsigned webhook and another client's record are rejected.</desc>
   <rect width="1280" height="360" rx="18" fill="#101a26"/>
 
   <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
-    <text x="64" y="138" font-size="60" font-weight="700" fill="#f4f7fb" letter-spacing="-1">Mohsen Bernaoui</text>
-    <text x="66" y="184" font-size="26" fill="#c3d0de">Full-stack developer in Tunis</text>
-    <text x="66" y="240" font-size="19" fill="#8fa3b8">Java · Spring Boot · Quarkus · Go · Rust</text>
-    <text x="66" y="270" font-size="19" fill="#8fa3b8">Node.js · React · Angular · TypeScript</text>
-    <text x="66" y="300" font-size="19" fill="#8fa3b8">Flutter · React Native · Python</text>
+    <text x="64" y="112" font-size="60" font-weight="700" fill="#f4f7fb" letter-spacing="-1">Mohsen Bernaoui</text>
+    <text x="66" y="156" font-size="26" fill="#c3d0de">Full-stack developer in Tunis</text>
+    <text x="66" y="194" font-size="19" font-weight="700" fill="#6fd9a4">Open to full-stack and AI roles, in Tunisia or remote</text>
+    <text x="66" y="246" font-size="19" fill="#8fa3b8">Java · Spring Boot · Quarkus · Go · Rust</text>
+    <text x="66" y="276" font-size="19" fill="#8fa3b8">Node.js · React · Angular · TypeScript</text>
+    <text x="66" y="306" font-size="19" fill="#8fa3b8">Flutter · React Native · Python · machine learning</text>
   </g>
 
   <rect x="648" y="44" width="584" height="272" rx="12" fill="#0a111a" stroke="#22344a"/>
